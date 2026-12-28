@@ -19,6 +19,10 @@ After completing it, record the result and schedule the next occurrence.
 | Solar or other power equipment check | Per manufacturer instructions | Equipment manual, compatible tools | ___ | ___ | ___ |
 | Cooking equipment inspection | Per manufacturer instructions and local safety guidance | Equipment manual | ___ | ___ | ___ |
 | Household contact and plan review | On a chosen recurring date and after changes | Contact list, plan | ___ | ___ | ___ |
+| Account and device security review | Regularly and after important changes | Account recovery details, devices | ___ | ___ | ___ |
+| Offline backup and restore test | On a chosen recurring date and after backup changes | Encrypted offline drive, test location | ___ | ___ | ___ |
+| Offline continuity test | On a chosen recurring date and after equipment changes | Maps, devices, radio, backup power | ___ | ___ | ___ |
+| Printed records and official contacts review | Regularly and after household changes | Printed records, official contact list | ___ | ___ | ___ |
 | Dress rehearsal | After setup, on a chosen recurring date, and after significant changes | Plan, supplies, equipment instructions | ___ | ___ | ___ |
 
 Use the [pre-collapse readiness checklist](@/guides/pre-collapse-readiness.md)

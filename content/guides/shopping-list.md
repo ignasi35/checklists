@@ -7,7 +7,9 @@ This is a starter inventory, not a prescribed quantity list. Tailor it to
 household needs, local conditions, available storage, and official guidance.
 For each item, record its quantity, storage location, related process, and
 purchase, inspection, expiry, or replacement date. Keep sensitive household
-inventory and storage details private.
+inventory and storage details private. Plan supplies to support the household
+for at least 72 hours if essential services are disrupted, following local
+guidance. See the [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
 
 ## Durable equipment
 
@@ -27,6 +29,14 @@ Buy once when suitable, then inspect, maintain, and replace when needed.
   lanterns. Quantity / compatible power / next test: ___.
 - [ ] **Storage and organization:** appropriate containers and labels for
   supplies. Quantity / location / next check: ___.
+- [ ] **Offline records:** printed contacts, local maps, medical details,
+  insurance and financial records, utility, and service-provider information
+  in a secure, accessible folder. Review date: ___.
+- [ ] **Offline backup storage:** an external drive suitable for an encrypted
+  backup of important files. Test restoration and keep the drive offline when
+  not in use. Next test: ___.
+- [ ] **Account-management tool:** a password manager and a recovery plan for
+  important household accounts. Setup / review date: ___.
 
 ## Consumables and scheduled replacements
 
@@ -46,9 +56,10 @@ advice, and local guidance.
   professionals where appropriate; track expiry dates: ___.
 - [ ] **Daily sanitation:** hygiene, cleaning, menstrual-care, and waste
   supplies suited to household needs. Quantity / replenishment date: ___.
-- [ ] **Money and trade goods:** consider access to payment methods, a suitable
-  amount of cash, and lawful, practical goods if barter is relevant locally.
-  Keep any holdings and storage details private; review date: ___.
+- [ ] **Money and trade goods:** maintain more than one payment option and a
+  small amount of emergency cash in small bills. Consider lawful, practical
+  goods if barter is relevant locally. Keep holdings and storage details
+  private; review date: ___.
 - [ ] **Other household-specific supplies:** ___.
 
 ## Link items to processes

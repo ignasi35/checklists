@@ -15,7 +15,19 @@ items from the [shopping list](@/guides/shopping-list.md).
   according to their labels, instructions, and availability.
 - Review changing household needs, including health, accessibility, and
   dependents, and revise responsibilities accordingly.
+- Coordinate with trusted neighbours and community support networks where
+  appropriate, while keeping sensitive household details private.
 - Keep records of decisions, repairs, and upcoming tasks; update the calendar
   when the plan changes.
 - Follow current local authority guidance and seek qualified assistance for
   health, utility, or equipment issues.
+- As services recover, review financial accounts and transactions and verify
+  that important payments or transfers completed correctly.
+- If an account may have been compromised, change its password using a known
+  official route and report suspicious activity through the appropriate
+  financial institution or local reporting channel.
+- Continue monitoring important accounts and financial records for several
+  weeks after services are restored.
+
+These recovery checks are drawn from the
+[digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
