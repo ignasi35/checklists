@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}
+  {% set guide_section = get_section(path="guides/_index.md") %}
+  {{ guide_section.title }} · {{ config.title }}
+{% endblock title %}
+
+{% block description %}
+  {% set guide_section = get_section(path="guides/_index.md") %}
+  {{ guide_section.description }}
+{% endblock description %}
+
+{% block content %}
+  {% set guide_section = get_section(path="guides/_index.md") %}
+  <section class="intro">
+    <h1>{{ guide_section.title }}</h1>
+    {{ guide_section.content | safe }}
+  </section>
+  <section aria-label="{{ guide_section.title }} topics">
+    <div class="card-grid">
+      {% for subsection_path in guide_section.subsections %}
+        {% set subsection = get_section(path=subsection_path) %}
+        <a class="card" href="{{ subsection.permalink }}">
+          <h2>{{ subsection.title }}</h2>
+          <p>{{ subsection.description }}</p>
+        </a>
+      {% endfor %}
+      {% for page in guide_section.pages %}
+        <a class="card" href="{{ page.permalink }}">
+          <h2>{{ page.title }}</h2>
+          <p>{{ page.description }}</p>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+{% endblock content %}

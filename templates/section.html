@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}{{ section.title }} · {{ config.title }}{% endblock title %}
+{% block description %}{{ section.description }}{% endblock description %}
+
+{% block content %}
+  <section class="intro">
+    <h1>{{ section.title }}</h1>
+    {{ section.content | safe }}
+  </section>
+  <section aria-label="{{ section.title }} topics">
+    <div class="card-grid">
+      {% for subsection_path in section.subsections %}
+        {% set subsection = get_section(path=subsection_path) %}
+        <a class="card" href="{{ subsection.permalink }}">
+          <h2>{{ subsection.title }}</h2>
+          <p>{{ subsection.description }}</p>
+        </a>
+      {% endfor %}
+      {% for page in section.pages %}
+        <a class="card" href="{{ page.permalink }}">
+          <h2>{{ page.title }}</h2>
+          <p>{{ page.description }}</p>
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+{% endblock content %}
