@@ -35,6 +35,6 @@ items from the [shopping list](@/guides/shopping-list.md).
 
 These recovery checks are drawn from the
 [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
-Kit maintenance follows the [emergency kit checklist](@/guides/emergency-kit-checklist.md),
+Kit maintenance follows the [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md),
 [Catalan Civil Protection guidance](@/bibliography.md#catalan-emergency-kit),
 and [older-adult guidance](@/bibliography.md#older-adult-emergency-kit).

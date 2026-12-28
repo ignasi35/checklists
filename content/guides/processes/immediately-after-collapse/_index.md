@@ -35,4 +35,4 @@ professional medical, utility, or safety advice. Continue account and device
 security practices during the disruption. See the
 [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
 For kit contents, including pets and individual support needs, see the
-[emergency kit checklist](@/guides/emergency-kit-checklist.md).
+[shopping list](@/guides/shopping-list.md).

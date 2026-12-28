@@ -6,6 +6,8 @@
     <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
     <title>{% block title %}{{ config.title }}{% endblock title %}</title>
     <link rel="stylesheet" href="{{ get_url(path='style.css') }}">
+    <script src="{{ get_url(path='shopping-list-core.js') }}" defer></script>
+    <script src="{{ get_url(path='shopping-list.js') }}" defer></script>
   </head>
   <body>
     <header class="site-header">

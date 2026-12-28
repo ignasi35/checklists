@@ -42,9 +42,10 @@ checks separately on the [calendar and maintenance checklist](@/guides/calendar-
 
 - [ ] Complete the household-specific [shopping list](@/guides/shopping-list.md),
   including quantities, storage locations, and lifecycle dates.
-- [ ] Assemble the [emergency kit](@/guides/emergency-kit-checklist.md), store
-  it accessibly, and make sure household members know where it is and can
-  manage its weight.
+- [ ] Follow the [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md)
+  to assemble the kits using the [shopping list](@/guides/shopping-list.md),
+  store them accessibly, and make sure household members know where they are
+  and can manage their weight.
 - [ ] Prepare supplies to support the household for at least 72 hours if
   essential services are disrupted, following applicable local guidance.
 - [ ] Check the amount of drinking water against local recommendations; the
