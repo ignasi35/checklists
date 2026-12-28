@@ -28,6 +28,13 @@ items from the [shopping list](@/guides/shopping-list.md).
   financial institution or local reporting channel.
 - Continue monitoring important accounts and financial records for several
   weeks after services are restored.
+- Replenish kit items after use and review food, water, medicines, and
+  equipment dates before they expire.
+- Recheck household-specific supplies and evacuation arrangements when
+  people's needs or pets change.
 
 These recovery checks are drawn from the
 [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
+Kit maintenance follows the [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md),
+[Catalan Civil Protection guidance](@/bibliography.md#catalan-emergency-kit),
+and [older-adult guidance](@/bibliography.md#older-adult-emergency-kit).

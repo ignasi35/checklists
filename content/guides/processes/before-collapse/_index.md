@@ -25,6 +25,18 @@ and any manufacturer instructions needed for safe operation.
 Check quantities and condition, rotate consumables according to their labels,
 replenish used or expired supplies, and update the next review date.
 
+## Build and maintain emergency kits
+
+**When:** During initial setup, after any use, when household needs change,
+and on the scheduled kit review date.
+
+**Requires:** The [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md),
+the [shopping list](@/guides/shopping-list.md), and a calendar.
+
+Follow the process to select supplies, pack each kit accessibly, and keep it
+ready. Review the [Catalan Civil Protection guidance](@/bibliography.md#catalan-emergency-kit)
+and [older-adult kit guidance](@/bibliography.md#older-adult-emergency-kit).
+
 ## Digital continuity and account security
 
 **When:** During initial setup, on a recurring review date, and when important
