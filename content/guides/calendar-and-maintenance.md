@@ -23,8 +23,12 @@ After completing it, record the result and schedule the next occurrence.
 | Offline backup and restore test | On a chosen recurring date and after backup changes | Encrypted offline drive, test location | ___ | ___ | ___ |
 | Offline continuity test | On a chosen recurring date and after equipment changes | Maps, devices, radio, backup power | ___ | ___ | ___ |
 | Printed records and official contacts review | Regularly and after household changes | Printed records, official contact list | ___ | ___ | ___ |
+| Household emergency kit inspection | On a chosen recurring date, after use, and after needs change | Kit checklist, inventory, expiry dates | ___ | ___ | ___ |
+| Vehicle kit and seasonal equipment check | At a chosen interval and when route or season changes | Vehicle kit, local requirements | ___ | ___ | ___ |
+| Pet identification and evacuation arrangements | Regularly and after changes | Pet records, carrier, contact list | ___ | ___ | ___ |
 | Dress rehearsal | After setup, on a chosen recurring date, and after significant changes | Plan, supplies, equipment instructions | ___ | ___ | ___ |
 
 Use the [pre-collapse readiness checklist](@/guides/pre-collapse-readiness.md)
 to confirm the initial setup is complete. For the rehearsal steps, see
-[Dress rehearsal](@/guides/processes/before-collapse/dress-rehearsal.md).
+[Dress rehearsal](@/guides/processes/before-collapse/dress-rehearsal.md) and
+the [emergency kit checklist](@/guides/emergency-kit-checklist.md).

@@ -42,12 +42,21 @@ checks separately on the [calendar and maintenance checklist](@/guides/calendar-
 
 - [ ] Complete the household-specific [shopping list](@/guides/shopping-list.md),
   including quantities, storage locations, and lifecycle dates.
+- [ ] Assemble the [emergency kit](@/guides/emergency-kit-checklist.md), store
+  it accessibly, and make sure household members know where it is and can
+  manage its weight.
 - [ ] Prepare supplies to support the household for at least 72 hours if
   essential services are disrupted, following applicable local guidance.
+- [ ] Check the amount of drinking water against local recommendations; the
+  [Catalan source](@/bibliography.md#catalan-emergency-kit) recommends at
+  least 1.5 litres per person per day.
 - [ ] Identify where the plan and supplies can be found; keep an accessible
   copy if digital access is unavailable.
 - [ ] Read the instructions for equipment that household members may need to
   operate.
+- [ ] If you have pets, update their identification and veterinary details;
+  plan a carrier, food, medication, evacuation helper, and pet-friendly
+  destination.
 
 ## Schedule and test
 
@@ -58,3 +67,6 @@ checks separately on the [calendar and maintenance checklist](@/guides/calendar-
 
 These digital continuity additions are based on the
 [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
+Kit contents and animal arrangements are based on
+[Catalan Civil Protection guidance](@/bibliography.md#catalan-emergency-kit)
+and its [guidance for older adults](@/bibliography.md#older-adult-emergency-kit).
