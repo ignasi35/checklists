@@ -18,10 +18,17 @@ equipment instructions for anything being tested.
 3. Practice the agreed communication and check-in steps.
 4. Verify that selected equipment works by following its instructions and
    using it only in conditions it is designed for.
-5. Review the results together. Record missing, expired, damaged, or
+5. Test whether essential devices and applications work without Wi-Fi or
+   mobile data. Open downloaded maps, try backup communications and power,
+   and confirm smart-home systems can be operated manually.
+6. Confirm important files can be restored from backup in a safe test
+   location without overwriting the originals.
+7. Review the results together. Record missing, expired, damaged, or
    unfamiliar items and assign a person and due date to each fix.
-6. Re-test important fixes and update the inventory and calendar.
+8. Re-test important fixes and update the inventory and calendar.
 
 Keep the exercise controlled: do not interrupt essential utilities or use
 equipment in an unsafe or unapproved way. For cooking or heating equipment,
-follow the manufacturer's instructions and local fire-safety guidance.
+follow the manufacturer's instructions and local fire-safety guidance. See
+the [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist)
+for the digital readiness checks.

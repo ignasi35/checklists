@@ -12,10 +12,20 @@ and the supplies selected on the [shopping list](@/guides/shopping-list.md).
    local authorities. Seek emergency or professional help when needed.
 2. Use the household's agreed communication and check-in plan; note who has
    been contacted and who still needs an update.
-3. Use planned supplies and equipment only as intended. Keep track of what is
+3. Verify urgent requests and important claims through known official or
+   trusted channels before acting or sharing information. Never share
+   passwords, banking details, or multi-factor authentication codes in
+   response to an unexpected request; convincing messages or media may be
+   AI-generated.
+4. If a payment or transfer appears to fail, record its details and verify its
+   status through the financial institution's official channel before trying
+   it again.
+5. Use planned supplies and equipment only as intended. Keep track of what is
    used, damaged, or running low.
-4. Reassess the situation when reliable new information arrives and adjust
+6. Reassess the situation when reliable new information arrives and adjust
    the plan to official guidance and household needs.
 
 Do not treat this outline as a substitute for local emergency instructions or
-professional medical, utility, or safety advice.
+professional medical, utility, or safety advice. Continue account and device
+security practices during the disruption. See the
+[digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
