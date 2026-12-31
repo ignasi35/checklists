@@ -20,4 +20,10 @@
       <li><a href="{{ maintenance.permalink }}">{{ maintenance.title }}</a></li>
     </ul>
   </nav>
+
+  {% set guide_section = get_section(path="guides/_index.md") %}
+  <section class="home-guides" aria-labelledby="home-guides-title">
+    <h2 id="home-guides-title">Guides</h2>
+    <a href="{{ guide_section.permalink }}">{{ guide_section.title }}</a>
+  </section>
 {% endblock content %}

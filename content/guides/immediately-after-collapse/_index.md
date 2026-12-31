@@ -1,6 +1,6 @@
 +++
-title = "Processes immediately after the collapse"
-description = "Initial actions when normal services or routines are disrupted."
+title = "Guidance immediately after a disruption"
+description = "Initial steps when normal services or routines are disrupted."
 +++
 
 **When:** As soon as a major disruption affects the household.

@@ -5,12 +5,12 @@ description = "Items to acquire, maintain, replenish, and rotate."
 
 This is a starter inventory, not a prescribed quantity list. Tailor it to
 household needs, local conditions, available storage, and official guidance.
-For each item, record its quantity, storage location, related process, and
+For each item, record its quantity, storage location, related guide, and
 purchase, inspection, expiry, or replacement date. Keep sensitive household
 inventory and storage details private. Plan supplies to support the household
 for at least 72 hours if essential services are disrupted, following local
 guidance. See the [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
-Use the [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md)
+Use the [kit-building guide](@/guides/before-collapse/building-emergency-kits.md)
 to pack and maintain kits using the items below.
 
 ## Durable equipment
@@ -122,12 +122,12 @@ item, record quantity / kit / storage location / next review: ___.
 - [ ] Assistive devices and personal essentials for older adults or people
   with disabilities. Check whether separate home and vehicle kits are useful.
 
-## Link items to processes
+## Connect items to relevant guides
 
-Record which process uses each item. For example, communications and
+Record which guide uses each item. For example, communications and
 illumination equipment should be included in the before-collapse
-[dress rehearsal](@/guides/processes/dress-rehearsal.md) and
-[kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md),
+[dress rehearsal](@/guides/dress-rehearsal.md) and
+[kit-building guide](@/guides/before-collapse/building-emergency-kits.md),
 and recurring checks belong on the [calendar](@/guides/calendar-and-maintenance.md).
 
 Never use cooking or heating equipment outside its approved setting. Follow

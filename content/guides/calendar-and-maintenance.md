@@ -1,9 +1,9 @@
 +++
 title = "Calendar and maintenance"
-description = "A template for scheduling recurring processes and item checks."
+description = "A template for scheduling recurring tasks and item checks."
 +++
 
-Recurring processes need dates, owners, and a record of what happened. Choose
+Recurring tasks need dates, owners, and a record of what happened. Choose
 intervals based on household needs, product labels, manufacturer instructions,
 and applicable professional or local guidance. Do not assume one schedule fits
 every item.
@@ -170,5 +170,5 @@ occurrence.
 
 Use the [pre-collapse readiness checklist](@/guides/pre-collapse-readiness.md)
 to confirm the initial setup is complete. For the rehearsal steps, see
-[Dress rehearsal](@/guides/processes/dress-rehearsal.md) and
-the [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md).
+[Dress rehearsal](@/guides/dress-rehearsal.md) and
+the [kit-building guide](@/guides/before-collapse/building-emergency-kits.md).

@@ -9,7 +9,7 @@ Add the date to the [calendar and maintenance checklist](@/guides/calendar-and-m
 
 **Requires:** The [pre-collapse readiness checklist](@/guides/pre-collapse-readiness.md),
 the [shopping list](@/guides/shopping-list.md), the
-[kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md),
+[kit-building guide](@/guides/before-collapse/building-emergency-kits.md),
 household contacts, and the equipment instructions for anything being tested.
 
 1. Choose a safe, limited scenario and tell everyone participating what is
@@ -35,4 +35,4 @@ follow the manufacturer's instructions and local fire-safety guidance. See
 the [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist)
 for the digital readiness checks. Include household-specific and pet
 arrangements from the [shopping list](@/guides/shopping-list.md) and follow
-the [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md).
+the [kit-building guide](@/guides/before-collapse/building-emergency-kits.md).

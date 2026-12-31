@@ -92,7 +92,7 @@ article {
   line-height: 1.7;
 }
 
-.process-tag {
+.guide-tag {
   display: inline-block;
   margin-left: 0.4rem;
   padding: 0.15rem 0.55rem;
@@ -103,12 +103,12 @@ article {
   vertical-align: middle;
 }
 
-.process-tag--pre-event {
+.guide-tag--pre-event {
   background: #e4efe8;
   color: #15583f;
 }
 
-.process-tag--post-event {
+.guide-tag--post-event {
   background: #f3eadc;
   color: #704b16;
 }

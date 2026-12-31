@@ -42,7 +42,7 @@ checks separately on the [calendar and maintenance checklist](@/guides/calendar-
 
 - [ ] Complete the household-specific [shopping list](@/guides/shopping-list.md),
   including quantities, storage locations, and lifecycle dates.
-- [ ] Follow the [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md)
+- [ ] Follow the [kit-building guide](@/guides/before-collapse/building-emergency-kits.md)
   to assemble the kits using the [shopping list](@/guides/shopping-list.md),
   store them accessibly, and make sure household members know where they are
   and can manage their weight.
@@ -63,7 +63,7 @@ checks separately on the [calendar and maintenance checklist](@/guides/calendar-
 
 - [ ] Add periodic equipment checks, supply rotation, expiry reviews, and the
   dress rehearsal to a calendar.
-- [ ] Run the [dress rehearsal](@/guides/processes/dress-rehearsal.md),
+- [ ] Run the [dress rehearsal](@/guides/dress-rehearsal.md),
   record gaps, assign follow-up actions, and re-test important fixes.
 
 These digital continuity additions are based on the
