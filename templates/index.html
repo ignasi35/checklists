@@ -15,15 +15,11 @@
       {% set shopping_list = get_page(path="guides/shopping-list.md") %}
       <li><a href="{{ shopping_list.permalink }}">{{ shopping_list.title }}</a></li>
       {% set pre_collapse = get_page(path="guides/pre-collapse-readiness.md") %}
-      <li><a href="{{ pre_collapse.permalink }}">{{ pre_collapse.title }}</a></li>
+      <li><a href="{{ pre_collapse.permalink }}">Pre-collapse readiness checklist</a></li>
+      {% set guide_section = get_section(path="guides/_index.md") %}
+      <li><a href="{{ guide_section.permalink }}">Guides</a></li>
       {% set maintenance = get_page(path="guides/calendar-and-maintenance.md") %}
       <li><a href="{{ maintenance.permalink }}">{{ maintenance.title }}</a></li>
     </ul>
   </nav>
-
-  {% set guide_section = get_section(path="guides/_index.md") %}
-  <section class="home-guides" aria-labelledby="home-guides-title">
-    <h2 id="home-guides-title">Guides</h2>
-    <a href="{{ guide_section.permalink }}">{{ guide_section.title }}</a>
-  </section>
 {% endblock content %}
