@@ -1,18 +1,12 @@
 +++
 title = "Processes before the collapse"
 description = "Preparation, recurring checks, and practice before an emergency."
+template = "processes.html"
 +++
 
 Complete setup tasks ahead of time, then keep the plan and equipment ready
 through scheduled checks. Record the required items and next due date for each
 recurring process in the [calendar and maintenance checklist](@/guides/calendar-and-maintenance.md).
-
-## Dress rehearsal
-
-Run a dress rehearsal once the initial setup is complete, at a recurring
-interval chosen for the household, and after significant changes or repairs.
-Put the rehearsal on the calendar. Follow the [dress rehearsal checklist](@/guides/processes/before-collapse/dress-rehearsal.md)
-and record gaps so they can be corrected and tested again.
 
 ## Inventory and equipment checks
 
@@ -32,10 +26,6 @@ and on the scheduled kit review date.
 
 **Requires:** The [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md),
 the [shopping list](@/guides/shopping-list.md), and a calendar.
-
-Follow the process to select supplies, pack each kit accessibly, and keep it
-ready. Review the [Catalan Civil Protection guidance](@/bibliography.md#catalan-emergency-kit)
-and [older-adult kit guidance](@/bibliography.md#older-adult-emergency-kit).
 
 ## Digital continuity and account security
 
@@ -60,3 +50,11 @@ records, and the household's backup power and communication options.
 
 Use the [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist)
 when reviewing this process.
+
+## Dress rehearsal
+
+Run a dress rehearsal once the initial setup is complete, at a recurring
+interval chosen for the household, and after significant changes or repairs.
+Put the rehearsal on the calendar. Follow the
+[dress rehearsal process](@/guides/processes/dress-rehearsal.md) and
+record gaps so they can be corrected and tested again.

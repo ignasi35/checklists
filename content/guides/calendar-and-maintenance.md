@@ -170,5 +170,5 @@ occurrence.
 
 Use the [pre-collapse readiness checklist](@/guides/pre-collapse-readiness.md)
 to confirm the initial setup is complete. For the rehearsal steps, see
-[Dress rehearsal](@/guides/processes/before-collapse/dress-rehearsal.md) and
+[Dress rehearsal](@/guides/processes/dress-rehearsal.md) and
 the [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md).

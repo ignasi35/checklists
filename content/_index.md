@@ -1,7 +1,6 @@
 +++
 title = "Checklists"
-description = "Guides for getting prepared."
+description = "Practical checklists for household preparedness."
 +++
 
-Welcome! This site collects practical guides to getting prepared. Choose a
-section to start exploring.
+Choose a checklist to start planning and preparing.

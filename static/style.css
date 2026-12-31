@@ -61,45 +61,56 @@ h2 {
   margin-top: 2.5rem;
 }
 
-.intro {
+.checklist-list ul {
   max-width: 42rem;
-  margin-bottom: 2.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #dce3db;
 }
 
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: 1rem;
+.checklist-list li {
+  border-bottom: 1px solid #dce3db;
 }
 
-.card {
+.checklist-list a {
   display: block;
-  padding: 1.25rem;
-  border: 1px solid #dce3db;
-  border-radius: 0.75rem;
-  background: #fff;
+  padding: 1.25rem 0;
   color: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
   text-decoration: none;
 }
 
-.card:hover,
-.card:focus-visible {
-  border-color: #17684d;
-}
-
-.card h2,
-.card h3 {
-  margin: 0 0 0.5rem;
+.checklist-list a:hover,
+.checklist-list a:focus-visible {
   color: #17684d;
-}
-
-.card p {
-  margin: 0;
 }
 
 article {
   max-width: 44rem;
   line-height: 1.7;
+}
+
+.process-tag {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.5;
+  vertical-align: middle;
+}
+
+.process-tag--pre-event {
+  background: #e4efe8;
+  color: #15583f;
+}
+
+.process-tag--post-event {
+  background: #f3eadc;
+  color: #704b16;
 }
 
 .maintenance-cards {

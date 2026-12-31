@@ -63,7 +63,7 @@ checks separately on the [calendar and maintenance checklist](@/guides/calendar-
 
 - [ ] Add periodic equipment checks, supply rotation, expiry reviews, and the
   dress rehearsal to a calendar.
-- [ ] Run the [dress rehearsal](@/guides/processes/before-collapse/dress-rehearsal.md),
+- [ ] Run the [dress rehearsal](@/guides/processes/dress-rehearsal.md),
   record gaps, assign follow-up actions, and re-test important fixes.
 
 These digital continuity additions are based on the

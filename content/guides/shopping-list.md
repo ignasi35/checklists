@@ -126,7 +126,7 @@ item, record quantity / kit / storage location / next review: ___.
 
 Record which process uses each item. For example, communications and
 illumination equipment should be included in the before-collapse
-[dress rehearsal](@/guides/processes/before-collapse/dress-rehearsal.md) and
+[dress rehearsal](@/guides/processes/dress-rehearsal.md) and
 [kit-building process](@/guides/processes/before-collapse/building-emergency-kits.md),
 and recurring checks belong on the [calendar](@/guides/calendar-and-maintenance.md).
 
