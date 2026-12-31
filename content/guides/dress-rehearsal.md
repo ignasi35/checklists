@@ -8,7 +8,7 @@ household, and after significant changes, repairs, or equipment replacement.
 Add the date to the [calendar and maintenance checklist](@/guides/calendar-and-maintenance.md).
 
 **Requires:** The [pre-collapse readiness checklist](@/guides/pre-collapse-readiness.md),
-the [shopping list](@/guides/shopping-list.md), the
+the [shopping lists](@/guides/shopping-lists.md), the
 [kit-building guide](@/guides/before-collapse/building-emergency-kits.md),
 household contacts, and the equipment instructions for anything being tested.
 
@@ -34,5 +34,5 @@ equipment in an unsafe or unapproved way. For cooking or heating equipment,
 follow the manufacturer's instructions and local fire-safety guidance. See
 the [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist)
 for the digital readiness checks. Include household-specific and pet
-arrangements from the [shopping list](@/guides/shopping-list.md) and follow
+arrangements from the [shopping lists](@/guides/shopping-lists.md) and follow
 the [kit-building guide](@/guides/before-collapse/building-emergency-kits.md).

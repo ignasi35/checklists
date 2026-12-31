@@ -11,15 +11,13 @@
     <header class="site-header">
       <a class="site-title" href="{{ get_url(path='@/_index.md') }}">{{ config.title }}</a>
       <nav aria-label="Main navigation">
-        <a href="{{ get_url(path='@/_index.md') }}">Checklists</a>
+        <a href="{{ get_url(path='@/_index.md') }}">Main</a>
+        <a href="{{ get_url(path='@/guides/shopping-lists.md') }}">Shopping lists</a>
         <a href="{{ get_url(path='@/guides/_index.md') }}">Guides</a>
       </nav>
     </header>
     <main>
       {% block content %}{% endblock content %}
     </main>
-    <footer>
-      <p>Made with <a href="https://www.getzola.org/">Zola</a>.</p>
-    </footer>
   </body>
 </html>

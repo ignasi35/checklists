@@ -8,7 +8,7 @@ Find checklists and guidance for preparation, emergencies, and recovery.
 
 ## Checklists
 
-- [Shopping list](@/guides/shopping-list.md)
+- [Shopping lists](@/guides/shopping-lists.md)
 - [Pre-collapse readiness](@/guides/pre-collapse-readiness.md)
 - [Calendar and maintenance](@/guides/calendar-and-maintenance.md)
 

@@ -10,16 +10,28 @@
 
 {% block content %}
   <h1>{{ section.title }}</h1>
-  <nav class="checklist-list" aria-label="Checklists">
-    <ul>
-      {% set shopping_list = get_page(path="guides/shopping-list.md") %}
-      <li><a href="{{ shopping_list.permalink }}">{{ shopping_list.title }}</a></li>
-      {% set pre_collapse = get_page(path="guides/pre-collapse-readiness.md") %}
-      <li><a href="{{ pre_collapse.permalink }}">Pre-collapse readiness checklist</a></li>
-      {% set guide_section = get_section(path="guides/_index.md") %}
-      <li><a href="{{ guide_section.permalink }}">Guides</a></li>
-      {% set maintenance = get_page(path="guides/calendar-and-maintenance.md") %}
-      <li><a href="{{ maintenance.permalink }}">{{ maintenance.title }}</a></li>
-    </ul>
-  </nav>
+  {% set shopping_lists = get_page(path="guides/shopping-lists.md") %}
+  {% set pre_collapse = get_page(path="guides/pre-collapse-readiness.md") %}
+  {% set guide_section = get_section(path="guides/_index.md") %}
+  {% set maintenance = get_page(path="guides/calendar-and-maintenance.md") %}
+  <section aria-label="Checklists">
+    <div class="card-grid">
+      <a class="card" href="{{ shopping_lists.permalink }}">
+        <h2>{{ shopping_lists.title }}</h2>
+        <p>{{ shopping_lists.description }}</p>
+      </a>
+      <a class="card" href="{{ pre_collapse.permalink }}">
+        <h2>{{ pre_collapse.title }}</h2>
+        <p>{{ pre_collapse.description }}</p>
+      </a>
+      <a class="card" href="{{ guide_section.permalink }}">
+        <h2>{{ guide_section.title }}</h2>
+        <p>{{ guide_section.description }}</p>
+      </a>
+      <a class="card" href="{{ maintenance.permalink }}">
+        <h2>{{ maintenance.title }}</h2>
+        <p>{{ maintenance.description }}</p>
+      </a>
+    </div>
+  </section>
 {% endblock content %}

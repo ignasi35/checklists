@@ -1,13 +1,14 @@
 +++
 title = "Long-term guidance"
 description = "Routines for sustaining supplies, health, and communication over time."
+template = "guides.html"
 +++
 
 **When:** Once the disruption continues beyond the initial response; set
 household-specific daily, weekly, and periodic review times as appropriate.
 
 **Requires:** The household plan, current inventory, calendar, and relevant
-items from the [shopping list](@/guides/shopping-list.md).
+items from the [shopping lists](@/guides/shopping-lists.md).
 
 - Establish a sustainable routine for communication, essential household
   tasks, and checking reliable local updates.

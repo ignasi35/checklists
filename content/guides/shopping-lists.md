@@ -1,5 +1,5 @@
 +++
-title = "Shopping list"
+title = "Shopping lists"
 description = "Items to acquire, maintain, replenish, and rotate."
 +++
 
@@ -12,6 +12,16 @@ for at least 72 hours if essential services are disrupted, following local
 guidance. See the [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
 Use the [kit-building guide](@/guides/before-collapse/building-emergency-kits.md)
 to pack and maintain kits using the items below.
+
+## Lists on this page
+
+- [Durable equipment](#durable-equipment)
+- [Consumables and scheduled replacements](#consumables-and-scheduled-replacements)
+- [Emergency-kit contents](#emergency-kit-contents)
+  - [Household kit](#household-kit)
+  - [Evacuation kit](#evacuation-kit)
+  - [Vehicle kit](#vehicle-kit)
+  - [Pets and individual needs](#pets-and-individual-needs)
 
 ## Durable equipment
 

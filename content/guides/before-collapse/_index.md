@@ -13,7 +13,7 @@ recurring task in the [calendar and maintenance checklist](@/guides/calendar-and
 **When:** On the dates set in the household calendar and after using or
 repairing an item.
 
-**Requires:** The [shopping list](@/guides/shopping-list.md), inventory records,
+**Requires:** The [shopping lists](@/guides/shopping-lists.md), inventory records,
 and any manufacturer instructions needed for safe operation.
 
 Check quantities and condition, rotate consumables according to their labels,
@@ -25,7 +25,7 @@ replenish used or expired supplies, and update the next review date.
 and on the scheduled kit review date.
 
 **Requires:** The [kit-building guide](@/guides/before-collapse/building-emergency-kits.md),
-the [shopping list](@/guides/shopping-list.md), and a calendar.
+the [shopping lists](@/guides/shopping-lists.md), and a calendar.
 
 ## Digital continuity and account security
 

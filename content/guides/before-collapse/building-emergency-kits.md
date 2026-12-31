@@ -6,12 +6,12 @@ description = "Assemble accessible household, evacuation, vehicle, and pet kits.
 **When:** During initial household setup, after using a kit, when household
 needs change, and on the scheduled review date in the calendar.
 
-**Requires:** The [shopping list](@/guides/shopping-list.md), household plan,
+**Requires:** The [shopping lists](@/guides/shopping-lists.md), household plan,
 calendar, and applicable manufacturer and local guidance.
 
 1. Decide which kits are useful for the household, such as a home kit, an
    evacuation bag, a vehicle kit, and separate pet supplies.
-2. Select items from the [shopping list](@/guides/shopping-list.md), calculate
+2. Select items from the [shopping lists](@/guides/shopping-lists.md), calculate
    quantities for the household and planned duration, and tailor the contents
    for each person's and animal's needs.
 3. Pack each kit so it is easy to find, accessible, and manageable for the

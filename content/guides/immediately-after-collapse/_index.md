@@ -1,12 +1,13 @@
 +++
 title = "Guidance immediately after a disruption"
 description = "Initial steps when normal services or routines are disrupted."
+template = "guides.html"
 +++
 
 **When:** As soon as a major disruption affects the household.
 
 **Requires:** The household plan, contact list, [pre-collapse readiness checklist](@/guides/pre-collapse-readiness.md),
-and the supplies selected on the [shopping list](@/guides/shopping-list.md).
+and the supplies selected on the [shopping lists](@/guides/shopping-lists.md).
 
 1. Check on household members and follow current emergency instructions from
    local authorities. Seek emergency or professional help when needed.
@@ -35,4 +36,4 @@ professional medical, utility, or safety advice. Continue account and device
 security practices during the disruption. See the
 [digital disruption checklist source](@/bibliography.md#digital-disruption-checklist).
 For kit contents, including pets and individual support needs, see the
-[shopping list](@/guides/shopping-list.md).
+[shopping lists](@/guides/shopping-lists.md).

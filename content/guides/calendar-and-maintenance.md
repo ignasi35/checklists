@@ -126,7 +126,7 @@ occurrence.
   <section class="maintenance-card">
     <h2>Household emergency kit inspection</h2>
     <p><strong>When:</strong> On a chosen date, after use, and when needs change.</p>
-    <p><strong>Items or tools:</strong> Shopping list, kit contents, and expiry dates.</p>
+    <p><strong>Items or tools:</strong> Shopping lists, kit contents, and expiry dates.</p>
     <dl class="maintenance-card__tracking">
       <div><dt>Owner</dt><dd>________________</dd></div>
       <div><dt>Next due</dt><dd>________________</dd></div>

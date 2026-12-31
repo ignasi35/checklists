@@ -1,5 +1,5 @@
 base_url = "https://ignasi35.github.io/checklists"
-title = "Readiness lists"
+title = "Readiness checklists"
 description = "Guides, supplies, and checklists for household preparedness."
 default_language = "en"
 compile_sass = false

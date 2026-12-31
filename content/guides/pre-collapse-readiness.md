@@ -40,10 +40,10 @@ checks separately on the [calendar and maintenance checklist](@/guides/calendar-
 
 ## Supplies and equipment
 
-- [ ] Complete the household-specific [shopping list](@/guides/shopping-list.md),
+- [ ] Complete the household-specific [shopping lists](@/guides/shopping-lists.md),
   including quantities, storage locations, and lifecycle dates.
 - [ ] Follow the [kit-building guide](@/guides/before-collapse/building-emergency-kits.md)
-  to assemble the kits using the [shopping list](@/guides/shopping-list.md),
+  to assemble the kits using the [shopping lists](@/guides/shopping-lists.md),
   store them accessibly, and make sure household members know where they are
   and can manage their weight.
 - [ ] Prepare supplies to support the household for at least 72 hours if

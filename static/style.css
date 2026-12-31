@@ -61,30 +61,34 @@ h2 {
   margin-top: 2.5rem;
 }
 
-.checklist-list ul {
-  max-width: 42rem;
-  margin: 1.5rem 0 0;
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid #dce3db;
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
 }
 
-.checklist-list li {
-  border-bottom: 1px solid #dce3db;
-}
-
-.checklist-list a {
+.card {
   display: block;
-  padding: 1.25rem 0;
+  padding: 1.25rem;
+  border: 1px solid #dce3db;
+  border-radius: 0.75rem;
+  background: #fff;
   color: inherit;
-  font-size: 1.25rem;
-  font-weight: 700;
   text-decoration: none;
 }
 
-.checklist-list a:hover,
-.checklist-list a:focus-visible {
+.card:hover,
+.card:focus-visible {
+  border-color: #17684d;
+}
+
+.card h2 {
+  margin: 0 0 0.5rem;
   color: #17684d;
+}
+
+.card p {
+  margin: 0;
 }
 
 article {
@@ -153,10 +157,6 @@ article {
   min-height: 1.6rem;
   margin: 0;
   border-bottom: 1px solid #aebbb2;
-}
-
-.eyebrow {
-  font-size: 0.9rem;
 }
 
 footer {
