@@ -102,128 +102,50 @@ article {
   line-height: 1.7;
 }
 
-.eyebrow {
-  font-size: 0.9rem;
-}
-
-.shopping-calculator {
-  margin: 2rem 0;
-  padding: 1.25rem;
-  border: 1px solid #dce3db;
-  border-radius: 0.75rem;
-  background: #fff;
-}
-
-.shopping-calculator h2 {
-  margin-top: 0;
-}
-
-.shopping-calculator__household {
+.maintenance-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
-  gap: 1rem;
-}
-
-.shopping-calculator label {
-  display: block;
-  font-weight: 600;
-}
-
-.shopping-calculator input {
-  width: 100%;
-  min-height: 2.5rem;
-  margin-top: 0.25rem;
-  padding: 0.4rem 0.55rem;
-  border: 1px solid #aebbb2;
-  border-radius: 0.3rem;
-  color: inherit;
-  font: inherit;
-}
-
-.shopping-calculator input[aria-invalid="true"] {
-  border-color: #a52222;
-}
-
-.shopping-calculator__table-wrap {
-  overflow-x: auto;
-}
-
-.shopping-calculator table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-.shopping-calculator th,
-.shopping-calculator td {
-  padding: 0.5rem;
-  border-bottom: 1px solid #dce3db;
-  text-align: left;
-  vertical-align: middle;
-}
-
-.shopping-calculator__rates th:first-child {
-  min-width: 9rem;
-}
-
-.shopping-calculator__rates input {
-  min-width: 6rem;
-}
-
-.shopping-calculator__actions {
-  display: flex;
-  flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 1rem;
+  margin: 1.5rem 0;
 }
 
-.shopping-calculator button {
-  min-height: 2.5rem;
-  padding: 0.45rem 0.8rem;
-  border: 1px solid #17684d;
-  border-radius: 0.35rem;
+.maintenance-card {
+  padding: 1rem 1.1rem;
+  border: 1px solid #dce3db;
+  border-radius: 0.6rem;
   background: #fff;
-  color: #17684d;
-  font: inherit;
-  font-weight: 600;
-  cursor: pointer;
+  break-inside: avoid;
 }
 
-.shopping-calculator button:hover,
-.shopping-calculator button:focus-visible {
-  background: #eef5f0;
+.maintenance-card h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
 }
 
-.shopping-calculator__note,
-.shopping-calculator__status {
-  color: #56665e;
-  font-size: 0.92rem;
+.maintenance-card p {
+  margin: 0.35rem 0;
 }
 
-.shopping-calculator__status[data-error="true"] {
-  color: #a52222;
+.maintenance-card__tracking {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 0.5rem 1rem;
+  margin: 0.75rem 0 0;
 }
 
-.shopping-calculator__formula {
-  display: block;
-  min-width: 16rem;
+.maintenance-card__tracking dt {
   color: #56665e;
   font-size: 0.85rem;
+  font-weight: 600;
 }
 
-.shopping-calculator__results {
-  margin-top: 2rem;
+.maintenance-card__tracking dd {
+  min-height: 1.6rem;
+  margin: 0;
+  border-bottom: 1px solid #aebbb2;
 }
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+.eyebrow {
+  font-size: 0.9rem;
 }
 
 footer {
@@ -231,41 +153,6 @@ footer {
   border-top: 1px solid #dce3db;
   color: #56665e;
   font-size: 0.9rem;
-}
-
-@media print {
-  body.shopping-list-printing {
-    display: block;
-    max-width: none;
-    padding: 0;
-    color: #000;
-    background: #fff;
-  }
-
-  .shopping-list-printing .site-header,
-  .shopping-list-printing footer {
-    display: none;
-  }
-
-  .shopping-list-printing main {
-    padding: 0;
-  }
-
-  .shopping-list-printing main > article {
-    max-width: none;
-  }
-
-  .shopping-list-printing .shopping-calculator {
-    margin: 0;
-    padding: 0;
-    border: 0;
-    background: #fff;
-  }
-
-  .shopping-list-printing .shopping-calculator__controls,
-  .shopping-list-printing .shopping-calculator__actions {
-    display: none;
-  }
 }
 
 @media (max-width: 30rem) {

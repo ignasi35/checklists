@@ -49,7 +49,7 @@ advice, and local guidance.
   Quantity / use-by dates / rotation date: ___.
 - [ ] **Water and storage:** potable water and containers appropriate to local
   recommendations. [Catalan Civil Protection](@/bibliography.md#catalan-emergency-kit)
-  specifies at least 1.5 litres per person per day; calculate and review the
+  specifies at least 1.5 litres per person per day; plan and review the
   household quantity against local guidance. Storage check: ___.
 - [ ] **Cooking materials:** compatible fuel and other consumables where
   appropriate and legal. Storage instructions / quantity / review date: ___.
@@ -76,9 +76,9 @@ advice, and local guidance.
 ## Emergency-kit contents
 
 Select and size these items for home, evacuation, vehicle, pet, and individual
-kits as appropriate. The calculator below can help estimate food and water
-quantities; follow local guidance and household-specific advice. For each
-selected item, record quantity / kit / storage location / next review: ___.
+kits as appropriate. Plan quantities for the household and intended duration,
+following local guidance and household-specific advice. For each selected
+item, record quantity / kit / storage location / next review: ___.
 
 ### Household kit
 
@@ -121,92 +121,6 @@ selected item, record quantity / kit / storage location / next review: ___.
   identification bracelet for children who could become separated.
 - [ ] Assistive devices and personal essentials for older adults or people
   with disabilities. Check whether separate home and vehicle kits are useful.
-
-<section class="shopping-calculator" aria-labelledby="shopping-calculator-title">
-  <h2 id="shopping-calculator-title">Calculate household quantities</h2>
-  <p>
-    Set the household size and planning duration, then adjust the daily rates to
-    suit your household. The calculator runs in this browser; saved inputs are
-    stored only in this browser profile.
-  </p>
-  <div class="shopping-calculator__controls">
-    <div class="shopping-calculator__household">
-      <label>
-        People in household
-        <input id="shopping-people" type="number" min="1" step="1" value="1" required>
-      </label>
-      <label>
-        Days of supplies
-        <input id="shopping-days" type="number" min="1" step="1" value="3" required>
-      </label>
-    </div>
-    <h3>Daily quantity per person</h3>
-    <div class="shopping-calculator__table-wrap">
-      <table class="shopping-calculator__rates">
-        <thead>
-          <tr>
-            <th scope="col">Supply</th>
-            <th scope="col">Amount</th>
-            <th scope="col">Unit</th>
-            <th scope="col"><span class="visually-hidden">Remove</span></th>
-          </tr>
-        </thead>
-        <tbody id="shopping-rates">
-          <tr>
-            <th scope="row"><label for="shopping-water-amount">Potable water</label></th>
-            <td><input id="shopping-water-amount" data-rate="water" type="number" min="0" step="any" value="1.5" required></td>
-            <td><input id="shopping-water-unit" data-unit="water" type="text" maxlength="24" value="liters" required></td>
-            <td></td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="shopping-food-amount">Food</label></th>
-            <td><input id="shopping-food-amount" data-rate="food" type="number" min="0" step="any" value="3" required></td>
-            <td><input id="shopping-food-unit" data-unit="food" type="text" maxlength="24" value="servings" required></td>
-            <td></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="shopping-calculator__actions">
-      <button id="shopping-add-item" type="button">Add a supply</button>
-      <button id="shopping-reset" type="button">Reset inputs</button>
-    </div>
-    <p class="shopping-calculator__note">
-      Water starts at 1.5 liters per person per day, as noted in the guidance
-      above. Food starts at three servings per person per day. These are editable
-      planning rates, not a complete nutrition or medical recommendation. Set
-      personal health and medication needs with qualified professionals.
-    </p>
-    <p id="shopping-storage-status" class="shopping-calculator__status" role="status">
-      Saving inputs in this browser.
-    </p>
-  </div>
-  <div class="shopping-calculator__results" aria-live="polite">
-    <p id="shopping-summary"></p>
-    <div class="shopping-calculator__table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Supply</th>
-            <th scope="col">Daily rate per person</th>
-            <th scope="col">Household total</th>
-            <th scope="col">Calculation</th>
-          </tr>
-        </thead>
-        <tbody id="shopping-results"></tbody>
-      </table>
-    </div>
-    <p class="shopping-calculator__note">
-      Totals use the displayed daily rate multiplied by the number of people
-      and days. Review rates for household needs, local recommendations,
-      existing supplies, storage limits, and product packaging. Avoid entering
-      sensitive medical or household information.
-    </p>
-    <div class="shopping-calculator__actions">
-      <button id="shopping-print" type="button">Print shopping list</button>
-    </div>
-  </div>
-</section>
 
 ## Link items to processes
 

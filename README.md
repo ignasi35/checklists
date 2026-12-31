@@ -13,16 +13,6 @@ zola serve --port 8000
 Open <http://127.0.0.1:8000>. To create a production build locally, run
 `zola build`; the generated site will be in `public/`.
 
-## Run tests
-
-Install Node.js 22 or newer, then run the test suite from the repository root:
-
-```sh
-npm test
-```
-
-The tests use Node's built-in test runner and need no additional packages.
-
 ## Publish with GitHub Pages
 
 The workflow in `.github/workflows/pages.yml` builds the site and deploys it
